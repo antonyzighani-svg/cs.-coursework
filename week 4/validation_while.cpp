@@ -1,0 +1,19 @@
+#include <iostream>
+#include <iomanip>
+using namespace std;
+int main(){
+    int number = 0;
+    do{
+        cout << "Enter a postive number: ";
+        cin >> number;
+        if(number <= 0){
+            cout << "invalid!";    
+        }
+    }while(number <=0);
+    cout << "You entered: " << number << endl;
+
+    
+    
+    
+    return 0;
+}

@@ -1,0 +1,26 @@
+#include <iostream>
+#include <fstream>
+
+using namespace std;
+
+int main() {
+
+    // Trying to open a file that DOES NOT EXIST.
+    ifstream myFile("missing_file.txt");
+
+    // WE ARE SKIPPING THE is_open() CHECK!
+
+    string data;
+
+    cout << "Attempting to read from missing file..." << endl;
+
+    // Attempting to read from a failed stream
+    myFile >> data;
+
+    // What will print here?
+    cout << "Data read: " << data << endl;
+
+    cout << "Program continued running without crashing." << endl;
+
+    return 0;
+}
